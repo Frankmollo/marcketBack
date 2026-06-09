@@ -1,0 +1,19 @@
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Variables de entorno
+.env
+
+# Archivos estáticos o grandes
+uploads/
+uploads/zips/
+chroma_db/
+
+# Varios
+.vscode/
+.idea/
+.DS_Store
+*.rar
+*.zip
